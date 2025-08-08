@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">LojaApp</string>
+    <string name="nada_mais_ser_como_antes">Nada mais será como antes</string>
+    <string name="titulo_do_livro">Titulo do livro</string>
+    <string name="voltar">Voltar</string>
+</resources>
